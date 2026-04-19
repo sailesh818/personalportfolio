@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhanbal Rai | Portfolio</title>
+
+<style>
+:root {
+  --primary: #1b5e20;
+  --secondary: #43a047;
+  --light: #e8f5e9;
+  --dark: #1a1a1a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: var(--light);
+  color: #333;
+}
+
+/* HERO SECTION */
+header {
+  background: linear-gradient(to right, var(--primary), var(--secondary));
+  color: white;
+  padding: 60px 20px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.hero img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+}
+
+.hero-text p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* NAVBAR */
+nav {
+  background: white;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: var(--secondary);
+}
+
+/* SECTIONS */
+section {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+/* SKILLS */
+.skills span {
+  display: inline-block;
+  background: var(--secondary);
+  color: white;
+  padding: 8px 14px;
+  margin: 6px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.skills span:hover {
+  background: var(--primary);
+  transform: scale(1.05);
+}
+
+/* POSTS */
+.post {
+  background: var(--light);
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.post:hover {
+  background: #dcedc8;
+}
+
+/* CONTACT */
+#contact p {
+  margin: 8px 0;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--primary);
+  color: white;
+  margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero img {
+    width: 180px;
+    height: 180px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="hero">
+    <img src="clientimage.jpeg" alt="Dhanbal Rai">
+
+    <div class="hero-text">
+      <h1>Dhanbal Rai</h1>
+      <p>Senior Correspondent | Journalist | Storyteller</p>
+      <p>Kathmandu, Nepal</p>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#posts">Posts</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    Experienced Senior Correspondent with a passion for journalism and storytelling.
+    Skilled in reporting, editing, and news writing. Strong communication and multitasking abilities.
+  </p>
+  <p>
+    Fluent in English, Nepali, and Hindi. Passionate about music, literature, and exploring adventures.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>Social Media</span>
+    <span>Media Production</span>
+    <span>Media Industries</span>
+    <span>Media Tools</span>
+    <span>Copywriting</span>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Education & Experience</h2>
+  <p><strong>Central Department of Journalism and Mass Communication</strong></p>
+  <p>Tribhuvan University</p>
+  <p>Senior Correspondent</p>
+</section>
+
+<section id="posts">
+  <h2>Recent Posts</h2>
+
+  <div class="post">सम्झना ल😍</div>
+  <div class="post">आउनुस्, उहाँहरू र उहाँहरूका भूमिकाबारे सम्झिऔँ।</div>
+  <div class="post">नेपाली सङ्गीतकी एक अथक स्रष्टा आशा भोस्लेज्यू...</div>
+  <div class="post">फूल — तिम्रा लागि।</div>
+  <div class="post">म - सिर्फ एक "शब्द" हुँ, "अर्थ" त तिमी हौ!</div>
+
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: example@email.com</p>
+  <p>Website: nagariknews.com</p>
+  <p>Location: Kathmandu, Nepal</p>
+</section>
+
+<footer>
+  <p>© 2026 Dhanbal Rai | Portfolio</p>
+</footer>
+
+</body>
+</html>
